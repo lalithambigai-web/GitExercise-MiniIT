@@ -1,11 +1,6 @@
 Adam wakes up in the morning.
 He brushes his teeth.
-<<<<<<< HEAD
-Then he watched YouTube.
-He goes to class.
-=======
 Then he checked Instagram.
 He goes to class.
 He meet his friens.
 He learn new knowledge in class.
->>>>>>> at-the-class
